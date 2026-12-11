@@ -521,7 +521,7 @@ function buildCaches() {
   /* title */
   const T = L.title;
   C.title = layer(T.w, T.h, (g) => {
-    const parts2 = [['S', '#ff8fb5'], ['q', '#ffab6b'], ['u', '#ffd24d'], ['i', '#74d99f'], ['s', '#5fd0c8'], ['h', '#6fb4f2'], [' ', '#fff'], ['S', '#a98af0'], ['t', '#a98af0'], ['u', '#9d82ee'], ['d', '#9d82ee'], ['i', '#8f78ea'], ['o', '#8f78ea']];
+    const parts2 = [['S', '#ff8fb5'], ['q', '#ffab6b'], ['u', '#ffd24d'], ['i', '#74d99f'], ['s', '#5fd0c8'], ['h', '#6fb4f2'], ['a', '#a98af0'], ['b', '#9d82ee'], ['o', '#8f78ea'], ['o', '#8f78ea']];
     let size = Math.min(T.h * .9, T.w * .14);
     g.font = `900 ${size}px ${FONT}`;
     const full = parts2.map(p => p[0]).join('');
